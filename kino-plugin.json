@@ -1,0 +1,124 @@
+{
+  "id": "unlimitedsubs",
+  "name": "Toku Kino",
+  "version": "0.3.6",
+  "apiVersion": 9,
+  "entry": "plugin.js",
+  "description": "Super Sentai, Kamen Rider y Tokusatsu de ShadowRangers, por serie y año, con VOE y ShadowLiv. Requiere Kino 0.9.55 o superior.",
+  "hosts": [
+    "www.subsunlimiteds.com",
+    "ulsapi.unlimiteds.workers.dev",
+    "vk.com",
+    "*.vk.com",
+    "vkvideo.ru",
+    "*.vkvideo.ru",
+    "shadowrangers.live",
+    "voe.sx",
+    "teresapoliticallearn.com",
+    "shadowliv.xyz",
+    "api.github.com",
+    "megankiddifference.com"
+  ],
+  "browser": "pages",
+  "streamHosts": "any",
+  "color": "#267DBA",
+  "categories": [
+    "series"
+  ],
+  "capabilities": [
+    "search",
+    "home",
+    "episodes",
+    "resolve",
+    "browse"
+  ],
+  "settings": [
+    {
+      "key": "catalog",
+      "type": "section",
+      "label": "Catálogo",
+      "hint": "Estado al abrir Ajustes o terminar la carga del catálogo."
+    },
+    {
+      "key": "catalogStatus",
+      "type": "status",
+      "label": "Super Sentai"
+    },
+    {
+      "key": "catalogUpdated",
+      "type": "status",
+      "label": "Última carga Super Sentai (UTC)"
+    },
+    {
+      "key": "refreshCatalog",
+      "type": "action",
+      "label": "Actualizar catálogo Super Sentai"
+    },
+    {
+      "key": "riderStatus",
+      "type": "status",
+      "label": "Kamen Rider"
+    },
+    {
+      "key": "riderUpdated",
+      "type": "status",
+      "label": "Última carga Kamen Rider (UTC)"
+    },
+    {
+      "key": "refreshRiderCatalog",
+      "type": "action",
+      "label": "Actualizar catálogo Kamen Rider"
+    },
+    {
+      "key": "tokuStatus",
+      "type": "status",
+      "label": "Tokusatsu"
+    },
+    {
+      "key": "tokuUpdated",
+      "type": "status",
+      "label": "Última carga Tokusatsu (UTC)"
+    },
+    {
+      "key": "refreshTokuCatalog",
+      "type": "action",
+      "label": "Actualizar catálogo Tokusatsu"
+    },
+    {
+      "key": "sentaiArtworkSection",
+      "type": "section",
+      "label": "Imágenes de Sentai",
+      "hint": "Fondos propios. Logos preparados, pendientes de soporte en Kino."
+    },
+    {
+      "key": "sentaiArtworkStatus",
+      "type": "status",
+      "label": "Fondos y logos disponibles"
+    },
+    {
+      "key": "refreshSentaiArtwork",
+      "type": "action",
+      "label": "Actualizar imágenes de Sentai"
+    },
+    {
+      "key": "shadowServer",
+      "type": "select",
+      "label": "Fuente preferida",
+      "default": "voe",
+      "options": [
+        {
+          "value": "voe",
+          "label": "VOE"
+        },
+        {
+          "value": "shadowliv",
+          "label": "ShadowLiv"
+        }
+      ]
+    }
+  ],
+  "section": {
+    "label": "Toku Kino"
+  },
+  "fetchHosts": "any"
+}
