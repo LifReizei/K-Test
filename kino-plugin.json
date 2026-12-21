@@ -1,0 +1,73 @@
+{
+  "id": "sponsorskiptube",
+  "name": "SponsorSkipTube — YouTube sin publicidad",
+  "version": "0.0.1",
+  "apiVersion": 11,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "YouTube con SponsorBlock integrado. Fork funcional de TubeKino (GPL-3.0). Salta automáticamente patrocinios, intros, outros y autopromociones usando datos de SponsorBlock (CC BY-NC-SA 4.0).",
+  "hosts": [
+    "www.youtube.com",
+    "youtube.com",
+    "youtu.be",
+    "*.ytimg.com",
+    "*.googlevideo.com",
+    "sponsor.ajay.app",
+    "inv.nadeko.net",
+    "invidious.nerdvpn.de",
+    "invidious.tiekoetter.com",
+    "pipedapi.kavin.rocks",
+    "pipedapi.adminforge.de",
+    "pipedapi.leptons.xyz",
+    "piped-api.privacy.com.de",
+    "api.piped.yt"
+  ],
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "episodes",
+    "resolve",
+    "segments"
+  ],
+  "browser": true,
+  "debug": true,
+  "settings": [
+    {
+      "key": "pais",
+      "label": "País de tendencias y búsqueda",
+      "type": "text",
+      "default": "CO",
+      "hint": "Código ISO de 2 letras (CO, MX, AR, ES, US, etc.)"
+    },
+    {
+      "key": "calidad",
+      "label": "Calidad máxima",
+      "type": "select",
+      "default": "1080p",
+      "options": [
+        { "value": "360p", "label": "360p (ahorra datos)" },
+        { "value": "720p", "label": "720p" },
+        { "value": "1080p", "label": "1080p" },
+        { "value": "mejor", "label": "La mejor disponible" }
+      ]
+    },
+    {
+      "key": "sponsorblock",
+      "label": "SponsorBlock",
+      "type": "select",
+      "default": "si",
+      "options": [
+        { "value": "si", "label": "Sí, saltar publicidad automáticamente" },
+        { "value": "no", "label": "No, desactivado" }
+      ]
+    },
+    {
+      "key": "sb_categorias",
+      "label": "Categorías de SponsorBlock a saltar",
+      "type": "text",
+      "default": "sponsor,selfpromo,interaction,intro,outro,preview,music_offtopic",
+      "hint": "Lista separada por comas. Categorías válidas: sponsor, selfpromo, interaction, intro, outro, preview, music_offtopic, fill, poi_highlight, chapter, sponsored_segment, exclusive_access"
+    }
+  ]
+}
