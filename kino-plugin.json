@@ -1,0 +1,110 @@
+{
+  "id": "sponsorskiptube",
+  "name": "SponsorSkipTube - YouTube anónimo",
+  "version": "0.5.2",
+  "apiVersion": 11,
+  "entry": "plugin.js",
+  "author": "LifReizei (and Mumei)",
+  "icon": "icon.png",
+  "description": "YouTube anónimo con SponsorBlock. Resuelve video y audio con Innertube, Invidious y Piped.",
+  "hosts": [
+    "www.youtube.com",
+    "youtube.com",
+    "youtu.be",
+    "*.ytimg.com",
+    "*.googlevideo.com",
+    "sponsor.ajay.app",
+    "invidious.nerdvpn.de",
+    "invidious.tiekoetter.com",
+    "yewtu.be",
+    "invidious.privacyredirect.com",
+    "iv.melmac.space",
+    "invidious.f5.si",
+    "invidious.materialio.us",
+    "pipedapi.kavin.rocks",
+    "pipedapi.adminforge.de",
+    "pipedapi.leptons.xyz",
+    "api.piped.yt",
+    "pipedapi.reallyaweso.me"
+  ],
+  "capabilities": [
+    "search",
+    "home",
+    "browse",
+    "episodes",
+    "resolve",
+    "segments"
+  ],
+  "browser": true,
+  "debug": true,
+  "settings": [
+    {
+      "key": "resolver_mode",
+      "label": "Método de video",
+      "type": "select",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Auto" },
+        { "value": "innertube", "label": "Innertube" },
+        { "value": "invidious", "label": "Invidious" },
+        { "value": "piped", "label": "Piped" }
+      ]
+    },
+    {
+      "key": "innertube_client",
+      "label": "Cliente Innertube",
+      "type": "select",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Auto" },
+        { "value": "visionos", "label": "VISIONOS" },
+        { "value": "android_vr", "label": "ANDROID_VR" },
+        { "value": "ios", "label": "IOS" },
+        { "value": "android", "label": "ANDROID" }
+      ]
+    },
+    {
+      "key": "audio_source",
+      "label": "Fuente de audio",
+      "type": "select",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Auto" },
+        { "value": "visionos", "label": "VisionOS" },
+        { "value": "invidious", "label": "Invidious" },
+        { "value": "piped", "label": "Piped" }
+      ]
+    },
+    {
+      "key": "calidad",
+      "label": "Calidad máxima",
+      "type": "select",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Auto" },
+        { "value": "4320", "label": "4320p60 8K" },
+        { "value": "2160", "label": "2160p60 4K" },
+        { "value": "1440", "label": "1440p60 HD" },
+        { "value": "1080", "label": "1080p60 HD" },
+        { "value": "720", "label": "720p60" },
+        { "value": "480", "label": "480p" },
+        { "value": "360", "label": "360p" }
+      ]
+    },
+    {
+      "key": "sponsorblock",
+      "label": "SponsorBlock",
+      "type": "select",
+      "default": "si",
+      "options": [
+        { "value": "si", "label": "Sí" },
+        { "value": "no", "label": "No" }
+      ]
+    },
+    {
+      "key": "sb_categorias",
+      "label": "Categorías SponsorBlock",
+      "type": "text"
+    }
+  ]
+}
